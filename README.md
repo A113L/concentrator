@@ -1,5 +1,9 @@
 # CONCENTRATOR v3.5
 
+### Concentrator is now part of [RULEOPS](https://github.com/A113L/RULEOPS), fully integrated into its unified interface and toolchain.
+
+---
+
 > **Unified Hashcat Rule Processor** — Extract, generate, and process hashcat password rules with GPU acceleration, Markov chain modeling, and functional minimization.
 
 ---
